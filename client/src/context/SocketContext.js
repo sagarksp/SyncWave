@@ -11,7 +11,7 @@ export function SocketProvider({ children, accountId, deviceName }) {
   useEffect(() => {
     if (!accountId) return;
 
-    const socket = io("http://localhost:3001", { transports: ["websocket"] });
+    const socket = io("https://syncwave-wm5v.onrender.com/", { transports: ["websocket"] });
     socketRef.current = socket;
 
     socket.on("connect", () => {
