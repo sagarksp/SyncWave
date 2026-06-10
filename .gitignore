@@ -1,1 +1,8 @@
+<<<<<<< HEAD
 /node_modules
+=======
+
+# dependencies
+/client/node_modules
+/server/node_modules
+>>>>>>> a45d3d6547f35d4a82ef5c856849902c7a4f4402

@@ -1,4 +1,5 @@
 {
+<<<<<<< HEAD
   "name": "syncwave-server",
   "version": "1.0.0",
   "description": "SyncWave server with JioSaavn proxy",
@@ -16,4 +17,10 @@
   "devDependencies": {
     "nodemon": "2.0.22"
   }
+=======
+  "name": "syncwave",
+  "version": "1.0.0",
+  "private": true,
+  "description": "See README.md for setup instructions"
+>>>>>>> a45d3d6547f35d4a82ef5c856849902c7a4f4402
 }
